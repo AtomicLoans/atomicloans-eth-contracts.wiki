@@ -25,6 +25,7 @@ Defines an alternative script to the `Collateral Script` where the refundable an
 **Note:** The main difference between the Collateral Script and Collateral Agent Script, is the third party agent that provides a layer of trust to each side that certain parts of the debt agreement will be fulfilled. For example ensuring that lender accepts repayment of the loan, or signs the multisig to move the p2sh funds for auction. If the Lender and Borrower choose to create a debt agreement without the automator agent, they must be prepared for seizable/refundable periods. 
 
 `Collateral Swap Script`:
+Defines the p2sh script that the funds are sent to after the auction has finished where the pubkeyhash of the bidder is specified to avoid front running. 
 
 ## Atomic Loans Process step by step
 
