@@ -34,9 +34,24 @@ Defines the p2sh script that the funds are sent to after the auction has finishe
 ## Atomic Loans Process step by step (without automator)
 
 1. **Lender** creates Loan **Fund** with parameters for min/max loan amount, min/max loan duration, the interest rates, liquidation ratio, etc. 
+ * ```function open(
+        uint256  mila_,  // Min Loan Amount
+        uint256  mala_,  // Max Loan Amount
+        uint256  mild_,  // Min Loan Duration
+        uint256  mald_,  // Max Loan Duration
+        uint256  rat_,   // Liquidation Ratio (to 6 decimal places)
+        uint256  lint_,  // Hourly Interest Rate to ten decimal places (i.e. 0.000799086758% would be inputed as 7990868)
+        uint256  lpen_,  // Liquidation Penalty Rate
+        uint256  lfee_,  // Optional Automation Fee Rate
+        address  agent_, // Optional Address Automated Agent
+        ERC20    tok_,   // Debt Token
+        Currency cur_,   // Currency contract
+        Vars     vars_   // Variable contract
+    ) public returns (bytes32 fund) {```
 2. **Lender** funds the Loan **Fund** with ERC20 stablecoin tokens. 
 3. **Lender** generates 4 secret hashes (1 for the debt agreement, and 3 for potential auctions)
 4. **Lender** sets Bitcoin Pubkey
 5. **Borrower** requests loan from Loan **Fund**
+6. 
 
 ## Atomic Loans Process step by step (with automator)
