@@ -27,5 +27,12 @@ Defines an alternative script to the `Collateral Script` where the refundable an
 `Collateral Swap Script`:
 Defines the p2sh script that the funds are sent to after the auction has finished where the pubkeyhash of the bidder is specified to avoid front running. 
 
-## Atomic Loans Process step by step
+## Atomic Loans Process step by step (without automator)
 
+1. **Lender** creates Loan **Fund** with parameters for min/max loan amount, min/max loan duration, the interest rates, liquidation ratio, etc. 
+2. **Lender** funds the Loan **Fund** with ERC20 stablecoin tokens. 
+3. **Lender** generates 4 secret hashes (1 for the debt agreement, and 3 for potential auctions)
+4. **Lender** sets Bitcoin Pubkey
+5. **Borrower** requests loan from Loan **Fund**
+
+## Atomic Loans Process step by step (with automator)
