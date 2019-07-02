@@ -34,7 +34,8 @@ Defines the p2sh script that the funds are sent to after the auction has finishe
 ## Atomic Loans Process step by step (without automator)
 
 1. **Lender** creates Loan **Fund** with parameters for min/max loan amount, min/max loan duration, the interest rates, liquidation ratio, etc. 
- * ```function open(
+```
+function open(
         uint256  mila_,  // Min Loan Amount
         uint256  mala_,  // Max Loan Amount
         uint256  mild_,  // Min Loan Duration
