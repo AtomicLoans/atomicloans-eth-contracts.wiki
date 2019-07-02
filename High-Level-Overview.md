@@ -1,9 +1,9 @@
-Abstract: Atomic swaps enable the transfer of value between the cryptocurrencies of various blockchains without the need to trust an intermediary. In this paper, we propose the concept of atomic loans, which utilize
+**Abstract:** Atomic swaps enable the transfer of value between the cryptocurrencies of various blockchains without the need to trust an intermediary. In this paper, we propose the concept of atomic loans, which utilize
 atomic swap technology to allow market participants to create overcollateralized debt instruments in a trustless and disintermediated manner. The primary use cases for atomic loans include enabling fiat/stablecoin
 access for cryptocurrency holders to participate within legacy systems, as well as enabling leverage for margin trading. We also introduce a bidding process for liquidating collateral in the case of default which provides the
 ability for a more fair distribution of collateral.
 
-On the Ethereum side, there are 3 major contracts. 
+On the **Ethereum** side, there are 3 major contracts. 
 
 `Funds.sol`: 
 Manages Loan Funds created by Lender, enabling them to create a pool of liquidity and allow borrowers to borrow from that liquidity. 
@@ -13,6 +13,18 @@ Manages Loans that have been requested from `Funds.sol` or created manually.
 
 `Sales.sol`:
 Manages Collateral Auctions in the case that the loan goes below the minimum collateralization ratio or defaults. 
+
+On the **Bitcoin** side, there are also 3 major contracts
+
+`Collateral Script`:
+Defines the script to be used for the refundable and seizable p2sh's for a debt agreement directly between a Lender and Borrower. 
+
+`Collateral Agent Script`:
+Defines an alternative script to the `Collateral Script` where the refundable and seizable p2sh's for a debt agreement is defined between a Lender, Borrower, and Automator agent. This script is similar to a 2 of 3 multisig where the Automator agent can reveal secrets in the case of repayment and act in the 2 of 3 multisig in order to ensure the collateral is moved to the necessary p2sh for auction. 
+
+**Note:** The main difference between the Collateral Script and Collateral Agent Script, is the third party agent that provides a layer of trust to each side that certain parts of the debt agreement will be fulfilled. For example ensuring that lender accepts repayment of the loan, or signs the multisig to move the p2sh funds for auction. Without the automator agent, both the Lender and Borrower run into the issue of if either party disappears, they must wait for a timeout, and then receive a predetermined percentage of the collateral (defined with seizable and refundable amounts). 
+
+`Collateral Swap Script`:
 
 ## Atomic Loans Process step by step
 
