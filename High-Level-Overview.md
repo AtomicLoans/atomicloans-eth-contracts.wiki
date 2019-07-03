@@ -70,6 +70,19 @@ function take(bytes32,bytes32)
 
 ### Repay Loan
 
+1. **Borrower** repays loan
+```js
+function pay(bytes32,uint256)
+```
+2a. **Lender** accepts loan repayment
+```js
+function pull(bytes32,bytes32)
+```
+2b. **Lender** doesn't accept loan repayment and **Borrower** refunds repayment
+```js
+function unpay(bytes32)
+```
+
 ### Default on loan or lon collateralization ratio below liquidation ratio
 
 ## Atomic Loans Process step by step (with automator)
