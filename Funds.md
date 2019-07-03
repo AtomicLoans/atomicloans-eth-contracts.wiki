@@ -24,3 +24,27 @@ function open(
         Vars     vars_   // Variable contract
     ) public returns (bytes32 fund)
 ```
+
+### push
+
+The `lender` sends funds to loan fund
+
+```js
+function push(bytes32 fund, uint256 amt) public
+```
+
+### gen
+
+The `lender` generates secret hashes for loan fund
+
+```js
+function gen(bytes32[] memory sechs_) public
+```
+
+### set pubkey
+
+The `lender` sets the Bitcoin pubkey associated with their loan fund
+
+```js
+function set(bytes memory pubk) public
+```
