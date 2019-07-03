@@ -1,5 +1,3 @@
-# Funds
-
 The funds contract manages Loan **Funds** created by **Lenders**. It enables Lenders to pool their liquidity, and allows borrowers to request loans from this liquidity. Lenders can set their loan preferences, such as min/max loan amount, min/max loan duration, liquidation ratio, etc. 
 
 The common functions in this contract are:
