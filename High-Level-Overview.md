@@ -34,5 +34,3 @@ Defines an alternative script to the `Collateral Script` where the refundable an
 
 `Collateral Swap Script`:
 Defines the p2sh script that the funds are sent to after the auction has finished where the pubkeyhash of the bidder is specified to avoid front running. 
-
-## Atomic Loans Process step by step (with automator)
