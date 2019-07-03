@@ -53,9 +53,13 @@ function set(bytes)
 ```js
 function req(bytes32,uint256,uint256,uint256,bytes32[4],bytes)
 ```
-6. **Borrower** locks collateral in p2sh
+6. **Borrower** locks collateral in p2sh (`BitcoinCollateralProvider.js`)
 ```js
 function lock (refundableValue, seizableValue, borrowerPubKey, lenderPubKey, secretHashA1, secretHashA2, secretHashB1, secretHashB2, loanExpiration, biddingExpiration, seizureExpiration)
+```
+7. **Lender** marks collateral as locked
+```js
+function mark(bytes32)
 ```
 
 ## Atomic Loans Process step by step (with automator)
