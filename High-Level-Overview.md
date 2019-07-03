@@ -68,4 +68,8 @@ function take(bytes32,bytes32)
 
 **At this point, either the Borrower repays the loan, defaults on the loan, or the loan collateralization ratio falls below the liquidation ratio.**
 
+### Repay Loan
+
+### Default on loan or lon collateralization ratio below liquidation ratio
+
 ## Atomic Loans Process step by step (with automator)
