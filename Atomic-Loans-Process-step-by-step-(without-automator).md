@@ -1,5 +1,3 @@
-## Atomic Loans Process step by step (without automator)
-
 1. **Lender** creates Loan **Fund** with parameters for min/max loan amount, min/max loan duration, the interest rates, liquidation ratio, etc. (`Funds.sol`)
 ```js
 function open(uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,address,ERC20,Currency,Vars)
