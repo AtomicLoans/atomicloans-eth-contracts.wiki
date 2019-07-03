@@ -61,5 +61,11 @@ function lock (refundableValue, seizableValue, borrowerPubKey, lenderPubKey, sec
 ```js
 function mark(bytes32)
 ```
+8. **Borrower** takes the loan amount
+```js
+function take(bytes32,bytes32)
+```
+
+**At this point, either the Borrower repays the loan, defaults on the loan, or the loan collateralization ratio falls below the liquidation ratio.**
 
 ## Atomic Loans Process step by step (with automator)
